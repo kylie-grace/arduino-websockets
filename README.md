@@ -1,4 +1,17 @@
-> **Freenove / Launcher integration:** read [FREENOVE_PLATFORM.md](FREENOVE_PLATFORM.md) for this branch's changes, build identity, license boundaries and actual qualification. Upstream documentation is preserved below.
+# Arduino WebSockets patch — Freenove FNK0104S edition
+
+This maintained source edition supports the Freenove touchscreen platform.
+Read [changes, build instructions and qualification](FREENOVE_PLATFORM.md) for this component's integration, tested version and limitations.
+
+**Recorded status:** Compiled into qualified native client at exact pin; dependency, not a selectable app
+
+**Upstream:** [Links2004/arduinoWebSockets](https://github.com/Links2004/arduinoWebSockets). Original authorship, Git history and license notices are retained.
+
+**Source license:** `LGPL-2.1-or-later`. Dependencies and assets retain their separate terms.
+
+---
+
+## Preserved README
 
 WebSocket Server and Client for Arduino [![Build Status](https://github.com/Links2004/arduinoWebSockets/actions/workflows/main.yml/badge.svg?branch=master)](https://github.com/Links2004/arduinoWebSockets/actions?query=branch%3Amaster)
 ===========================================
