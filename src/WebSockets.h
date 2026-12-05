@@ -3,6 +3,10 @@
  * @date 20.05.2015
  * @author Markus Sattler
  *
+ * Downstream modification: ESP32 Platform contributors, 2026-11-22,
+ * make the ESP WebSocket frame limit configurable. Publication notice
+ * added 2026-12-05; original LGPL-2.1-or-later terms remain unchanged.
+ *
  * Copyright (c) 2015 Markus Sattler. All rights reserved.
  * This file is part of the WebSockets for Arduino.
  *
