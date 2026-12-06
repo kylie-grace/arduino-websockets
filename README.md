@@ -5,6 +5,14 @@ Read [changes, build instructions and qualification](FREENOVE_PLATFORM.md) for t
 
 **Recorded status:** Compiled into qualified native client at exact pin; dependency, not a selectable app
 
+## What this edition adds
+
+- Let an ESP application opt into a 32,768-byte frame limit without changing the default for other users.
+- Retain the native client's exact qualified dependency pin separately from this notice-only publication tip.
+- Build as a library dependency, not a selectable firmware app; retain LGPL source and notice obligations.
+
+[Support for this fork](SUPPORT_FREENOVE.md) · [Contributing to this edition](CONTRIBUTING_FREENOVE.md)
+
 **Upstream:** [Links2004/arduinoWebSockets](https://github.com/Links2004/arduinoWebSockets). Original authorship, Git history and license notices are retained.
 
 **Source license:** `LGPL-2.1-or-later`. Dependencies and assets retain their separate terms.
