@@ -1,6 +1,6 @@
 # Support: Arduino WebSockets patch for Freenove
 
-[Maintained repository](https://github.com/kylie-grace/arduino-websockets) · [Platform handbook](https://github.com/kylie-grace/esp32-platform)
+[Maintained repository](https://github.com/kylie-grace/arduino-websockets)
 
 Report this edition's changes in [this maintained repository](https://github.com/kylie-grace/arduino-websockets/issues) when its Issues feature is enabled.
 

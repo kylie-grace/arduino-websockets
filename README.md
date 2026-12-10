@@ -1,3 +1,7 @@
+![AppDeck component branding](docs/freenove/assets/arduino-websockets.svg)
+
+AppDeck component branding illustration, not a screenshot.
+
 # Arduino WebSockets patch — Freenove FNK0104S edition
 
 This maintained source edition supports the Freenove touchscreen platform.
@@ -13,11 +17,15 @@ Read [changes, build instructions and qualification](FREENOVE_PLATFORM.md) for t
 
 [Support for this fork](SUPPORT_FREENOVE.md) · [Contributing to this edition](CONTRIBUTING_FREENOVE.md)
 
-[Maintained repository](https://github.com/kylie-grace/arduino-websockets) · [Platform handbook](https://github.com/kylie-grace/esp32-platform)
+**Codex-assisted engineering under the owner's direction.** [Credits and original authorship](CREDITS_FREENOVE.md).
+
+[Maintained repository](https://github.com/kylie-grace/arduino-websockets)
 
 **Upstream:** [Links2004/arduinoWebSockets](https://github.com/Links2004/arduinoWebSockets). Original authorship, Git history and license notices are retained.
 
 **Source license:** `LGPL-2.1-or-later`. Dependencies and assets retain their separate terms.
+
+Media notices: [AppDeck-Artwork-LICENSE.txt](docs/freenove/assets/licenses/AppDeck-Artwork-LICENSE.txt).
 
 ---
 
