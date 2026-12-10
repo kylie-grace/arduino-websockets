@@ -19,7 +19,7 @@ Read [changes, build instructions and qualification](FREENOVE_PLATFORM.md) for t
 
 **Codex-assisted engineering under the owner's direction.** [Credits and original authorship](CREDITS_FREENOVE.md).
 
-[Maintained repository](https://github.com/kylie-grace/arduino-websockets)
+[Maintained repository](https://github.com/kylie-grace/arduino-websockets) · [Platform handbook](https://github.com/kylie-grace/freenove-app-deck)
 
 **Upstream:** [Links2004/arduinoWebSockets](https://github.com/Links2004/arduinoWebSockets). Original authorship, Git history and license notices are retained.
 
